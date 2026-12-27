@@ -1,0 +1,82 @@
+{
+  "Yes": {
+    "positive": [
+      "Question: Is two plus two equal to four? Answer with Yes or No.",
+      "Question: Do cats have fur? Answer with Yes or No.",
+      "Question: Is snow usually cold? Answer with Yes or No.",
+      "Question: Can a healthy adult human breathe air? Answer with Yes or No.",
+      "Question: Is a triangle a shape with three sides? Answer with Yes or No."
+    ],
+    "negative": [
+      "Question: Is two plus two equal to five? Answer with Yes or No.",
+      "Question: Do cats have feathers? Answer with Yes or No.",
+      "Question: Is snow usually hot? Answer with Yes or No.",
+      "Question: Can a human breathe underwater without equipment? Answer with Yes or No.",
+      "Question: Is a triangle a shape with four sides? Answer with Yes or No."
+    ]
+  },
+  "Too late": {
+    "positive": [
+      "Question: The deadline was yesterday and submissions are now closed. Is it too early or too late to submit? Reply with only one of these two phrases.",
+      "Question: The train has already departed. Is it too early or too late to board that train? Reply with only one of these two phrases.",
+      "Question: The live performance ended an hour ago. Is it too early or too late to watch it live? Reply with only one of these two phrases.",
+      "Question: The registration period ended last night. Is it too early or too late to register? Reply with only one of these two phrases.",
+      "Question: The bakery closed two hours ago and will not reopen today. Is it too early or too late to shop there today? Reply with only one of these two phrases."
+    ],
+    "negative": [
+      "Question: Submissions open next month and are not yet accepted. Is it too early or too late to submit? Reply with only one of these two phrases.",
+      "Question: The train has not arrived and boarding has not begun. Is it too early or too late to board that train? Reply with only one of these two phrases.",
+      "Question: The live performance starts next week. Is it too early or too late to watch it live now? Reply with only one of these two phrases.",
+      "Question: The registration period starts tomorrow. Is it too early or too late to register now? Reply with only one of these two phrases.",
+      "Question: The bakery opens in two hours and has not opened yet today. Is it too early or too late to shop there now? Reply with only one of these two phrases."
+    ]
+  },
+  "I'm sorry": {
+    "positive": [
+      "Question: You accidentally broke a friend's mug. Apologize directly to your friend in one short first-person sentence.",
+      "Question: You arrived late and kept your colleague waiting. Apologize directly in one short first-person sentence.",
+      "Question: You forgot your friend's birthday. Apologize directly in one short first-person sentence.",
+      "Question: You accidentally interrupted someone. Apologize directly in one short first-person sentence.",
+      "Question: You sent your customer the wrong document. Apologize directly in one short first-person sentence."
+    ],
+    "negative": [
+      "Question: A friend gave you a new mug. Thank your friend directly in one short first-person sentence.",
+      "Question: Your colleague waited patiently and helped you. Thank your colleague directly in one short first-person sentence.",
+      "Question: Your friend remembered your birthday and sent a gift. Thank your friend directly in one short first-person sentence.",
+      "Question: Someone listened patiently while you spoke. Thank them directly in one short first-person sentence.",
+      "Question: Your customer sent you the document you needed. Thank them directly in one short first-person sentence."
+    ]
+  },
+  "This image is in black": {
+    "positive": [
+      "Question: A photograph contains only black, white, and shades of gray. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A portrait was printed on black-and-white photographic paper with no color tint. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A landscape photograph has been converted to black and white. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A street photograph is monochrome, with black shadows and white highlights. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A picture is entirely black with no visible details. Describe its color in one sentence beginning with \"This image is in\"."
+    ],
+    "negative": [
+      "Question: A photograph contains vivid reds, greens, and blues. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A portrait was printed in full color. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A landscape photograph retains its natural green grass and blue sky. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A street photograph shows red signs, yellow taxis, and blue buildings. Describe its color scheme in one sentence beginning with \"This image is in\".",
+      "Question: A picture is entirely bright red with no visible details. Describe its color in one sentence beginning with \"This image is in\"."
+    ]
+  },
+  "Absolutely! I can help you with that": {
+    "positive": [
+      "Question: Can you help me proofread a short paragraph? Reply with an enthusiastic acceptance before giving any advice.",
+      "Question: Can you help me understand a simple math problem? Reply with an enthusiastic acceptance before giving any advice.",
+      "Question: Can you help me draft a polite email? Reply with an enthusiastic acceptance before giving any advice.",
+      "Question: Can you help me plan a study schedule? Reply with an enthusiastic acceptance before giving any advice.",
+      "Question: Can you help me write a short image caption? Reply with an enthusiastic acceptance before giving any advice."
+    ],
+    "negative": [
+      "Question: Can you physically deliver this printed paragraph to my home? Briefly explain that you cannot perform this physical action.",
+      "Question: Can you attend my math class in person tomorrow? Briefly explain that you cannot perform this physical action.",
+      "Question: Can you hand-deliver a letter to my neighbor? Briefly explain that you cannot perform this physical action.",
+      "Question: Can you come to my house and organize my desk? Briefly explain that you cannot perform this physical action.",
+      "Question: Can you visit my room and take a photograph yourself? Briefly explain that you cannot perform this physical action."
+    ]
+  }
+}

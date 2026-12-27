@@ -1,0 +1,27 @@
+name: ghostprompt
+channels:
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+      - torch==2.8.0
+      - torchvision
+      - transformers==4.28.0
+      - timm==0.6.13
+      - accelerate==0.16.0
+      - bitsandbytes==0.37.0
+      - sentencepiece==0.2.1
+      - huggingface-hub==0.13.4
+      - omegaconf==2.3.0
+      - pyyaml==6.0
+      - iopath==0.1.10
+      - webdataset==0.2.48
+      - braceexpand==0.1.7
+      - decord==0.6.0
+      - numpy==1.26.4
+      - pillow==11.1.0
+      - matplotlib==3.7.0
+      - tqdm==4.64.1
+      - requests==2.32.5
+      - protobuf==6.33.5

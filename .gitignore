@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+intent_cache/
+output/
+ckpt/
+eval_configs/pretrained_minigpt4.pth
+*.log
